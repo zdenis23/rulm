@@ -8,6 +8,8 @@ from telegram import InlineKeyboardButton, InlineKeyboardMarkup, Update
 from telegram.ext import Updater, CommandHandler, Filters, CallbackContext, CallbackQueryHandler
 
 
+import utils.transport
+import utils.session
 class Client:
     def __init__(self, token, db_path, input_path):
         self.db = TinyDB(db_path, ensure_ascii=False)
